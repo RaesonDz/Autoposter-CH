@@ -1,0 +1,54 @@
+🔍 تقرير النظام الشامل
+==================================================
+⏰ التاريخ والوقت: 2025-09-25 02:04:15
+
+🔐 متغيرات البيئة:
+   TELEGRAM_BOT_TOKEN: ✅ موجود
+   ADMIN_CHAT_ID: ✅ موجود
+   NEWSAPI_KEY: ✅ موجود
+   GEMINI_API_KEY: ✅ موجود
+   UNSPLASH_ACCESS_KEY: ❌ مفقود
+   FACEBOOK_PAGE_ACCESS_TOKEN: ❌ مفقود
+   FACEBOOK_PAGE_ID: ❌ مفقود
+
+🗄️ قواعد البيانات:
+   articles.db: ✅ سليمة
+   content_analytics.db: ✅ سليمة
+   error_logs.db: ✅ سليمة
+
+📁 الملفات الأساسية:
+   bot.py: ✅ قابل للقراءة
+   storage.py: ✅ قابل للقراءة
+   fb_publisher.py: ✅ قابل للقراءة
+   news_fetcher.py: ✅ قابل للقراءة
+   image_generator.py: ✅ قابل للقراءة
+
+💾 الذاكرة:
+   total_memory: 62.81 GB
+   available_memory: 49.84 GB
+   memory_percent: 20.6%
+   status: ✅ طبيعي
+
+💿 مساحة القرص:
+   total_space: 49.12 GB
+   free_space: 16.85 GB
+   used_percent: 61.5%
+   status: ✅ كافية
+
+🌐 الاتصال بالشبكة:
+   Google: ✅ متصل
+   NewsAPI: ✅ متصل
+   Unsplash: ✅ متصل
+   Facebook: ⚠️ رمز الاستجابة: 400
+
+🔗 حالة APIs:
+   NewsAPI: OK
+   Gemini: OK
+   Unsplash: OK
+   Facebook: OK
+
+🚨 آخر الأخطاء:
+   - FACEBOOK_PERMISSION_DENIED: Facebook API permissions insufficient for photo po...
+   - FACEBOOK_PERMISSION_DENIED: Facebook API permissions insufficient for photo po...
+   - FACEBOOK_PERMISSION_DENIED: Facebook API permissions insufficient for photo po...
+   - FACEBOOK_PERMISSION_DENIED: Facebook API permissions insufficient for photo po...

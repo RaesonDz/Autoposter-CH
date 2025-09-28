@@ -1,0 +1,6 @@
+2025-09-25 01:59:34,567 - __main__ - INFO - Created directory: data
+2025-09-25 01:59:34,568 - __main__ - INFO - Created directory: backup
+2025-09-25 01:59:34,569 - __main__ - WARNING - Missing environment variables: ['UNSPLASH_ACCESS_KEY', 'FACEBOOK_PAGE_ACCESS_TOKEN', 'FACEBOOK_PAGE_ID']
+2025-09-25 02:01:33,748 - __main__ - WARNING - Missing environment variables: ['UNSPLASH_ACCESS_KEY', 'FACEBOOK_PAGE_ACCESS_TOKEN', 'FACEBOOK_PAGE_ID']
+2025-09-25 02:01:45,816 - __main__ - WARNING - Missing environment variables: ['UNSPLASH_ACCESS_KEY', 'FACEBOOK_PAGE_ACCESS_TOKEN', 'FACEBOOK_PAGE_ID']
+2025-09-25 02:04:15,165 - __main__ - WARNING - Missing environment variables: ['UNSPLASH_ACCESS_KEY', 'FACEBOOK_PAGE_ACCESS_TOKEN', 'FACEBOOK_PAGE_ID']

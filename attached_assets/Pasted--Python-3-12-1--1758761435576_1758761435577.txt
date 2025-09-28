@@ -1,0 +1,90 @@
+"أريد منك إنشاء مشروع بوت تلجرام أوتوميشن كامل باستخدام Python 3.12+، يتضمن المميزات التالية:
+
+1. المتطلبات
+
+استخدام مكتبة python-telegram-bot لإنشاء البوت.
+
+استخدام NewsAPI لجلب مقالات متخصصة عن "Artificial Intelligence".
+
+استخدام Gemini API لترجمة المقالات للعربية، تلخيصها، وتحسينها.
+
+استخدام Unsplash API لتوليد صور عالية الجودة مرتبطة بالمقال.
+
+استخدام Facebook Graph API للنشر على صفحة فيسبوك باستخدام Access Token.
+
+تخزين المقالات المنشورة لمنع تكرارها (باستخدام SQLite أو JSON).
+
+جدولة نشر المقالات تلقائيًا بفاصل زمني محدد.
+
+واجهة إدارة داخل البوت لعرض سجل المنشورات.
+
+2. إعداد ملف .env
+
+يجب أن يحتوي الملف على:
+
+TELEGRAM_BOT_TOKEN=6857252018:AAEjKg5BeBv0P8hKWf3wOFXhfYmm2jhLSQA
+UNSPLASH_API_KEY=kiuBZktqMDTNirOxxrYrEK0RBM0gw3ahwH1O76qMESo
+ADMIN_CHAT_ID=5464520756
+GEMINI_API_KEY=AIzaSyBqs7bKtAZADBp0JiEeXBzi_5vkiX_POJs
+FACEBOOK_PAGE_TOKEN=EAAU75pmxWTgBPmPPfExN0kWrP5wU0U4C6DtUnZBBCFJjl342PcQ8ZB0oDViZAZCBCmPizIFl40TT1gZAZBwu1ZAOkWXbl76ABSSd7W9UegTJQgxqG1ZCZBUlV3omDJXGSsGCv3t2qKriVr4ff0ZCObUXpeGcbSuq09ncRA0pGRImFw3QMxGZBFxKTYO08YPYyFD
+NEWSAPI_KEY=10a9735693bc486c90e88edfa0b27f84
+
+3. الهيكل المقترح للمشروع
+
+
+telegram_fb_bot/
+├── .env
+├── bot.py
+├── news_fetcher.py
+├── translator.py
+├── image_generator.py
+├── fb_publisher.py
+├── scheduler.py
+├── storage.py
+├── requirements.txt
+└── README.md
+
+
+4. وظائف البوت
+
+/start: رسالة ترحيبية + لوحة مفاتيح خارجية تحتوي على الأزرار:
+
+نشر الآن
+
+عرض سجل المنشورات
+
+ضبط الجدولة
+
+/publish: جلب مقال، ترجمته، تحسينه، توليد صورة، ونشره على فيسبوك.
+
+/schedule: تحديد الفترة الزمنية للنشر التلقائي.
+
+/logs: عرض سجل المنشورات.
+
+5. مميزات إضافية
+
+استخدام Gemini API بإعدادات مخصصة لتحسين جودة النصوص والصور.
+
+جدولة تلقائية للنشر باستخدام مكتبة apscheduler.
+
+تخزين المقالات المنشورة في قاعدة بيانات SQLite لمنع التكرار.
+
+لوحة مفاتيح خارجية للبوت مع جميع الأزرار.
+
+النصوص والمحتوى داخل الدردشة.
+
+6. المتطلبات التقنية
+
+مكتبات بايثون: python-telegram-bot, requests, python-dotenv, apscheduler, sqlite3.
+
+اتصال APIs: NewsAPI, Gemini API, Unsplash API, Facebook Graph API.
+
+7. النتيجة المطلوبة
+
+مشروع بوت تلجرام كامل يعمل أوتوماتيكيًا.
+
+كود مرتب ومنظم في ملفات منفصلة.
+
+ملف README.md يشرح كيفية تشغيل البوت.
+
+أريد الكود كاملاً مع ملفات المشروع كما هو موضح أعلاه، بحيث يكون جاهزًا للتشغيل مباشرة بعد إدخال المفاتيح في .env."
